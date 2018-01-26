@@ -10,6 +10,12 @@
 
 # Tmux
 - `<C-b>` - The leader key (its the default)
+- `<C-b> [` || `<C-b> PageUp` - Puts you in scroll mode
+  * Once in scroll mode scroll with Up and Down arrows, `j` and `k` or arrows
+  * Quit scroll mode by pressing `q`
+  * Once in scroll mode you can search the pane history with `/` or `?` to reverse search
+  * Press `<CR>` (Enter) to escape the search
+  * Press `n` to find the next matching result
 - [Cheetsheet](https://leanpub.com/the-tao-of-tmux/read#appendix-cheatsheets)
 
 # Nesting Tmux in Tmate for remote pairing
